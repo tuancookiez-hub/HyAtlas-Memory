@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project is no longer maintained.** If anybody wants to take it over, feel free: fork it and carry on, or open an issue to let me know.
+
 ![HyAtlas Memory 5.0: memory you can take back](assets/hyatlas-v5.0.0-hero.png)
 
 # HyAtlas Memory: memory you can take back
